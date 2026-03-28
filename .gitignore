@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+*.egg-info/
+.semfind/
+sample_data/
+test_real_data/
+demo_project/
+semfind-go
+semfind.egg-info/
+*.npy
+*.npz
+node_modules/
+.venv/
+venv/
