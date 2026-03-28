@@ -1,0 +1,9 @@
+# Test data (don't index during normal use)
+sample_data/
+test_real_data/
+demo_project/
+
+# Generated/build files
+*.html
+cmd/
+__pycache__/
