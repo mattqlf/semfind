@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "semfind"
+version = "0.1.0"
+description = "Semantic search across every file type."
+requires-python = ">=3.10"
+dependencies = [
+    "google-genai",
+    "python-dotenv",
+    "numpy",
+    "pymupdf",
+]
+
+[project.scripts]
+semfind = "semfind_pkg.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["semfind_pkg*"]
